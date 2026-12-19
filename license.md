@@ -184,4 +184,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Supermarket Together · Updated 2026-12-18 · Shared under the MIT License*
+*Supermarket Together · Updated 2026-12-19 · Shared under the MIT License*
